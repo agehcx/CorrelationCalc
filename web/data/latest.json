@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-12T23:40:46.951230Z",
+  "generated_at": "2026-12-13T11:40:08.737075Z",
   "lookbacks": {
     "30": {
       "lookback_days": 30,
-      "corr": 0.9002133960428171,
+      "corr": 0.8985525231951862,
       "stats": {
         "mean": {
-          "btc": -0.013344285931567801,
-          "eth": -0.010497199673173196
+          "btc": -0.011377003430502504,
+          "eth": -0.008830534159045613
         },
         "std": {
-          "btc": 0.04454411297994241,
-          "eth": 0.04126595497838109
+          "btc": 0.04445420639545307,
+          "eth": 0.04091572850761806
         },
         "min": {
           "btc": -0.14220305093534236,
@@ -26,46 +26,46 @@
         {
           "target": "BTC",
           "hedge": "ETH",
-          "hedge_ratio_units": 0.9717261418134282,
-          "target_w": 0.50716982383785,
-          "hedge_w": -0.49283017616215
+          "hedge_ratio_units": 0.9762612271668759,
+          "target_w": 0.5060059805117857,
+          "hedge_w": -0.4939940194882142
         },
         {
           "target": "ETH",
           "hedge": "BTC",
-          "hedge_ratio_units": 0.8339635248493047,
-          "target_w": 0.5452671148855969,
-          "hedge_w": -0.45473288511440313
+          "hedge_ratio_units": 0.8270292975615883,
+          "target_w": 0.5473365979049334,
+          "hedge_w": -0.45266340209506656
         }
       ],
       "examples": [
         {
           "target": "BTC",
           "hedge": "ETH",
-          "target_dollars": 50.716982383785,
-          "hedge_dollars": -49.283017616215005,
-          "hedge_units_per_target_unit": -0.9717261418134282
+          "target_dollars": 50.60059805117857,
+          "hedge_dollars": -49.39940194882142,
+          "hedge_units_per_target_unit": -0.9762612271668759
         },
         {
           "target": "ETH",
           "hedge": "BTC",
-          "target_dollars": 54.526711488559684,
-          "hedge_dollars": -45.473288511440316,
-          "hedge_units_per_target_unit": -0.8339635248493047
+          "target_dollars": 54.73365979049334,
+          "hedge_dollars": -45.26634020950666,
+          "hedge_units_per_target_unit": -0.8270292975615883
         }
       ]
     },
     "60": {
       "lookback_days": 60,
-      "corr": 0.8922410962714841,
+      "corr": 0.8931135113747455,
       "stats": {
         "mean": {
-          "btc": -0.009044855783405518,
-          "eth": -0.008596601002467966
+          "btc": -0.008495933551712213,
+          "eth": -0.007970023601984328
         },
         "std": {
-          "btc": 0.03399204804346026,
-          "eth": 0.03394866331802999
+          "btc": 0.034103218363027106,
+          "eth": 0.033872824843974324
         },
         "min": {
           "btc": -0.14220305093534236,
@@ -80,46 +80,46 @@
         {
           "target": "BTC",
           "hedge": "ETH",
-          "hedge_ratio_units": 0.8933813365989665,
-          "target_w": 0.5281556233126682,
-          "hedge_w": -0.47184437668733176
+          "hedge_ratio_units": 0.8991882206954774,
+          "target_w": 0.5265407552042434,
+          "hedge_w": -0.4734592447957566
         },
         {
           "target": "ETH",
           "hedge": "BTC",
-          "hedge_ratio_units": 0.8911023112553577,
-          "target_w": 0.5287921198383904,
-          "hedge_w": -0.4712078801616097
+          "hedge_ratio_units": 0.8870798413964804,
+          "target_w": 0.5299192848459332,
+          "hedge_w": -0.4700807151540668
         }
       ],
       "examples": [
         {
           "target": "BTC",
           "hedge": "ETH",
-          "target_dollars": 52.81556233126682,
-          "hedge_dollars": -47.184437668733175,
-          "hedge_units_per_target_unit": -0.8933813365989665
+          "target_dollars": 52.654075520424335,
+          "hedge_dollars": -47.34592447957566,
+          "hedge_units_per_target_unit": -0.8991882206954774
         },
         {
           "target": "ETH",
           "hedge": "BTC",
-          "target_dollars": 52.879211983839035,
-          "hedge_dollars": -47.12078801616097,
-          "hedge_units_per_target_unit": -0.8911023112553577
+          "target_dollars": 52.99192848459332,
+          "hedge_dollars": -47.00807151540668,
+          "hedge_units_per_target_unit": -0.8870798413964804
         }
       ]
     },
     "120": {
       "lookback_days": 120,
-      "corr": 0.8802928838666881,
+      "corr": 0.8800504497016859,
       "stats": {
         "mean": {
-          "btc": -0.0020189057559355005,
-          "eth": -0.0016236941969333353
+          "btc": -0.001905804582555595,
+          "eth": -0.00157469854972124
         },
         "std": {
-          "btc": 0.02974254951529869,
-          "eth": 0.033890607140773535
+          "btc": 0.029778706970989454,
+          "eth": 0.033897677205006804
         },
         "min": {
           "btc": -0.14220305093534236,
@@ -134,46 +134,46 @@
         {
           "target": "BTC",
           "hedge": "ETH",
-          "hedge_ratio_units": 0.7725490008961952,
-          "target_w": 0.5641592979908613,
-          "hedge_w": -0.4358407020091387
+          "hedge_ratio_units": 0.7731138715747511,
+          "target_w": 0.5639795706475821,
+          "hedge_w": -0.436020429352418
         },
         {
           "target": "ETH",
           "hedge": "BTC",
-          "hedge_ratio_units": 1.0030633144142185,
-          "target_w": 0.4992353425894792,
-          "hedge_w": -0.5007646574105209
+          "hedge_ratio_units": 1.0017784216477554,
+          "target_w": 0.49955578958477037,
+          "hedge_w": -0.5004442104152295
         }
       ],
       "examples": [
         {
           "target": "BTC",
           "hedge": "ETH",
-          "target_dollars": 56.41592979908613,
-          "hedge_dollars": -43.58407020091387,
-          "hedge_units_per_target_unit": -0.7725490008961952
+          "target_dollars": 56.39795706475821,
+          "hedge_dollars": -43.602042935241805,
+          "hedge_units_per_target_unit": -0.7731138715747511
         },
         {
           "target": "ETH",
           "hedge": "BTC",
-          "target_dollars": 49.923534258947925,
-          "hedge_dollars": -50.07646574105209,
-          "hedge_units_per_target_unit": -1.0030633144142185
+          "target_dollars": 49.955578958477034,
+          "hedge_dollars": -50.044421041522945,
+          "hedge_units_per_target_unit": -1.0017784216477554
         }
       ]
     },
     "150": {
       "lookback_days": 150,
-      "corr": 0.8775775428411321,
+      "corr": 0.8774653476804404,
       "stats": {
         "mean": {
-          "btc": -0.0017808442700888603,
-          "eth": -0.0013981176594589245
+          "btc": -0.001589619064586173,
+          "eth": -0.0011685262775502346
         },
         "std": {
-          "btc": 0.027071530166542825,
-          "eth": 0.031162242676824433
+          "btc": 0.027083193097720327,
+          "eth": 0.031090542478071977
         },
         "min": {
           "btc": -0.14220305093534236,
@@ -188,46 +188,46 @@
         {
           "target": "BTC",
           "hedge": "ETH",
-          "hedge_ratio_units": 0.7623766739411457,
-          "target_w": 0.5674155898601021,
-          "hedge_w": -0.4325844101398979
+          "hedge_ratio_units": 0.7643663170093835,
+          "target_w": 0.56677572585664,
+          "hedge_w": -0.43322427414335996
         },
         {
           "target": "ETH",
           "hedge": "BTC",
-          "hedge_ratio_units": 1.0101861324242625,
-          "target_w": 0.49746637083502854,
-          "hedge_w": -0.5025336291649714
+          "hedge_ratio_units": 1.0072990125891486,
+          "target_w": 0.49818188208548614,
+          "hedge_w": -0.5018181179145138
         }
       ],
       "examples": [
         {
           "target": "BTC",
           "hedge": "ETH",
-          "target_dollars": 56.74155898601021,
-          "hedge_dollars": -43.25844101398979,
-          "hedge_units_per_target_unit": -0.7623766739411457
+          "target_dollars": 56.677572585664,
+          "hedge_dollars": -43.322427414336,
+          "hedge_units_per_target_unit": -0.7643663170093835
         },
         {
           "target": "ETH",
           "hedge": "BTC",
-          "target_dollars": 49.746637083502854,
-          "hedge_dollars": -50.25336291649714,
-          "hedge_units_per_target_unit": -1.0101861324242625
+          "target_dollars": 49.81818820854861,
+          "hedge_dollars": -50.18181179145138,
+          "hedge_units_per_target_unit": -1.0072990125891486
         }
       ]
     },
     "180": {
       "lookback_days": 180,
-      "corr": 0.880260529703746,
+      "corr": 0.8801959329948544,
       "stats": {
         "mean": {
-          "btc": -0.0015915668294849586,
-          "eth": -0.0007482984350467638
+          "btc": -0.0014554957238253963,
+          "eth": -0.0007027442374253302
         },
         "std": {
-          "btc": 0.02569410254659935,
-          "eth": 0.030131418953473054
+          "btc": 0.02571298321295672,
+          "eth": 0.030135697330160215
         },
         "min": {
           "btc": -0.14220305093534236,
@@ -242,32 +242,32 @@
         {
           "target": "BTC",
           "hedge": "ETH",
-          "hedge_ratio_units": 0.7506285831694939,
-          "target_w": 0.5712233934793358,
-          "hedge_w": -0.4287766065206642
+          "hedge_ratio_units": 0.751018401905656,
+          "target_w": 0.5710962254375437,
+          "hedge_w": -0.4289037745624563
         },
         {
           "target": "ETH",
           "hedge": "BTC",
-          "hedge_ratio_units": 1.032279635399062,
-          "target_w": 0.49205826923696855,
-          "hedge_w": -0.5079417307630314
+          "hedge_ratio_units": 1.0315924063842137,
+          "target_w": 0.49222471833303383,
+          "hedge_w": -0.5077752816669662
         }
       ],
       "examples": [
         {
           "target": "BTC",
           "hedge": "ETH",
-          "target_dollars": 57.12233934793358,
-          "hedge_dollars": -42.87766065206642,
-          "hedge_units_per_target_unit": -0.7506285831694939
+          "target_dollars": 57.10962254375437,
+          "hedge_dollars": -42.89037745624563,
+          "hedge_units_per_target_unit": -0.751018401905656
         },
         {
           "target": "ETH",
           "hedge": "BTC",
-          "target_dollars": 49.205826923696854,
-          "hedge_dollars": -50.79417307630314,
-          "hedge_units_per_target_unit": -1.032279635399062
+          "target_dollars": 49.22247183330338,
+          "hedge_dollars": -50.77752816669662,
+          "hedge_units_per_target_unit": -1.0315924063842137
         }
       ]
     }
